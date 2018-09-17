@@ -1,6 +1,9 @@
 _"C'est l'argent qui fait tourner le monde"_
 
-Les anglais sont un peuple de commerçants et marins solides. Leur aristocratie est puissante, riche, dynamique et cultivée. Elle est aussi à la pointe du libéralisme en Europe et dans le monde.
+Les anglais sont un peuple de commerçants et marins solides. 
+
+Leur aristocratie est puissante, riche, dynamique et cultivée. Elle est aussi à la pointe du libéralisme en Europe et dans le monde.
+
 Ces qualités les ont rendus omniprésents dans toutes les cours et ils sont de presque tous les complots.
 Sur mer leur redoutable flotte domine sans partage depuis qu'elle a soumis celle de la France. Sur terre leur vaste réseau diplomatique ainsi que leur argent leur assure l'appui de presque toute les cours d'Europe si nécessaire. Ils sont à la base de la première coalition européenne contre la France comme ils seront de toutes les suivantes.
 
