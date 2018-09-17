@@ -5,9 +5,12 @@
 # Factions
 
 ## Internes
+
 Royalistes constitutionnels
+
 Républicains
+
 Conservateurs
 
 ## Externes
-[Les anglais](Les anglais)
+[Les anglais](Les_anglais)
