@@ -1,0 +1,5 @@
+À la fin du XVIIIème siècle l'aristocratie en France est en très grave crise. Toutes ses prérogatives ont été progressivement englouties. En haut par le roi qui a centralisé le pouvoir en France et dépossédé les aristocrates de la plupart de leurs fonctions. En bas par l'obsolescence de leurs privilèges de cens et l'enrichissement des bourgeois et commerçants.
+De plus la guerre est de moins en moins importante à l'échelle du seigneur car l'armée est nationale et même si les aristocrates y ont les meilleures places, n'importe qui peut y entrer et on s'y enrichit très peu.
+Enfin, le privilège aristocratique de ne pas payer d'impôts devient de plus en plus insupportable pour le tiers état.
+
+De tout ceci découle que le seigneur est de moins en moins respecté par ses serfs, et que son sang noble est de moins en moins pris au sérieux. Hors c'est cette croyance et cette confiance qui par le passé donnait une force et une assurance surnaturelle aux ancêtres de ces aristocrates. 
