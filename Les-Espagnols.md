@@ -2,4 +2,4 @@ Les espagnols sont un peuple fier, tourmenté et agressif qui, à l'heure de la 
 
 ![](https://pre00.deviantart.net/7663/th/pre/f/2013/025/a/6/conquistadores_by_7leipnir-d5snazn.jpg)
 
-Nul n'est plus adent catholique que les espagnols. La réforme protestante n'a jamais pu prendre pied en espagne. La sainte inquisition pourchasse et brûle les hérétiques, et leurs siècles de guerre contre leurs oppresseurs musulmans ont fait d'eux des défendeurs autoproclamés de la foi.
+Nul n'est plus ardent catholique que les espagnols. La réforme protestante n'a jamais pu prendre pied en espagne. La sainte inquisition pourchasse et brûle les hérétiques, et leurs siècles de guerre contre leurs oppresseurs musulmans ont fait d'eux des défenseurs autoproclamés de la foi.
