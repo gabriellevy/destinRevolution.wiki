@@ -1,0 +1,5 @@
+Les espagnols sont un peuple fier, tourmenté et agressif qui, à l'heure de la révolution et de la montée de l'athéisme, porte plus haut que jamais les valeurs de la monarchie, du christianisme, et de l'aristocratie guerrière. Ces valeurs les ont rendus redoutables à la guerre. Ce don couplé à leur esprit d'aventure a fait d'eux les maîtres de la plus grande partie de l'Amérique qu'ils ont conquis et dominé impitoyablement durant les siècles précédents.
+
+![](https://pre00.deviantart.net/7663/th/pre/f/2013/025/a/6/conquistadores_by_7leipnir-d5snazn.jpg)
+
+Nul n'est plus adent catholique que les espagnols. La réforme protestante n'a jamais pu prendre pied en espagne. La sainte inquisition pourchasse et brûle les hérétiques, et leurs siècles de guerre contre leurs oppresseurs musulmans ont fait d'eux des défendeurs autoproclamés de la foi.
