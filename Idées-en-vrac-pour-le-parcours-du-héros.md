@@ -6,6 +6,10 @@ Jeune noble d'une famille déchue appauvrie de vendée qui aura de bonnes raison
 Tout en ayant ces différents choix politiques il au aussi divers aventures plus terre à terre. Comme son hésitation à user de son influence de petit châtelain pour coucher avec une servante.
 Ses parents lui ont trouvé une héritière noble plutôt jolie. Est-ce qu'il accepte, essayer juste ? Refuse par principe ?
 
+--------------------------
+Il aura l'occasion d'expérimenter très légèrement la magie et les arts ésotériques (sauf si il choisit la voie du rationalisme extrême) ce qui donnera lieu à des discussions lui révélant la nature de la magie.
+Son essai à l'alchimie sera catastrophique car il l'abordera avec une foi de scientifique plutôt qu'avec celle du rêveur car l'alchimie n'est rien sans le rêve et la rationalité pure détruit son pouvoir qui est à la frontière de la magie.
+
 
 ------------------- 1792 : 
 
