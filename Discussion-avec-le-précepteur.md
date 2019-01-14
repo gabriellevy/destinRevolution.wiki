@@ -28,12 +28,19 @@ D. Il est inconvenant pour votre famille que vous lisiez ce genre de torchon.
 Si vraiment vous êtes curieux des idées nouvelles je pourrai à la rigueur vous faire lire Rousseau. Il a le mérite d'être un bon chrétien et de professer des idées généreuses, surtout envers le peuple. Il pêche par contre au niveau du respect envers l'aristocratie mais nous sommes malheureusement à ce sujet dans une période de grande décadence.
  - Avec joie -> E
  - Je préférerais apprendre sur le vrai gouvernement, celui par le roi et l'aristocratie -> F
+ - Je comprends qu'il faille connaître un peu de politique mais est-ce que je ne devrais pas surtout apprendre de quoi bien gagner ma vie ? -> G
 
 E. 
-+1 Populaire -> H
++1 Populaire -> 
 
 F. 
--1 Aristocratie +1 royauté -> H
+-1 Aristocratie +1 royauté -> 
+
+G.
++1 Carriériste -> H
 
 -----
-H. 
+H. Le travail est une chose importante mais en tant que noble votre devoir est avant tout de bien participer au gouvernement du royaume et des gens de votre domaine.
+
+ - Le travail me permettra de gagner en influence pour soigner ma réputation et celle de ma famille
+ - L'argent est tout de même très important. Il ouvre toutes les portes
