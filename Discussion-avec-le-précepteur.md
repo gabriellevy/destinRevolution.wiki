@@ -44,3 +44,19 @@ H. Le travail est une chose importante mais en tant que noble votre devoir est a
 
  - Le travail me permettra de gagner en influence pour soigner ma réputation et celle de ma famille
  - L'argent est tout de même très important. Il ouvre toutes les portes
+
+
+
+-----
+I. Je vois que vous y avez déjà bien réfléchi je suis étonné. Quel type de carrière vous intéresse le plus ? Je pourrai orienter vos leçons dans cette direction dès maintenant.
+
+ - La loi car elle allie l'influence politique, la réputation, et l'argent -> I1
+ - le commerce. Parmi les milieux financier la fortune et les relations se font à toute vitesse -> I2
+ - l'armée. C'est le devoir de tout noble bien né -> I3
+
+I1. 
+
+I2. Carriériste +1
+
+I3. Aristocratie +1
+
