@@ -14,10 +14,17 @@ Choix :
  - Oui et je n'ai jamais aimé. Ce Voltaire est un prétentieux agressif, menteur et sans doute athée -> C
 
 A : Je vois que du dégât a déjà été fait : il va falloir remédier à cela je le crains. Voltaire est un falsificateur qui trempe dans les affaires les plus sordides et écrase la noblesse et le clergé de sa méchanceté gratuite.
-Il est inconvenant pour votre famille que vous lisiez ce genre de torchon.
+Rebelle +1 Chrétien -1 -> D
 
-B.
+B. C'est aussi bien. Voltaire est un falsificateur qui trempe dans les affaires les plus sordides et écrase la noblesse et le clergé de sa méchanceté gratuite.
+-> D
 
-C.
+C. Vous avez mille fois raison.
+Chrétien +2 -> D
 
+-----
+D. Il est inconvenant pour votre famille que vous lisiez ce genre de torchon. 
+Si vraiment vous êtes ouvert aux idées nouvelles je pourrai à la rigueur vous faire lire Rousseau. Il a le mérite d'être un bon chrétien et de professer des idées généreuses, surtout envers le peuple. Il pêche par contre au niveau du respect envers l'aristocratie mais nous sommes malheureusement à ce sujet dans une période de grande décadence.
+ - Avec joie
+ - Je préférerais apprendre sur le vrai gouvernement, celui par le roi et l'aristocratie
 
