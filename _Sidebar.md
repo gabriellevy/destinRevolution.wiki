@@ -1,4 +1,4 @@
 ## Parcours semi chronologique
 
 ***
-[Discussion avec le précepteur](Discussion avec le precepteur)
+[Discussion avec le precepteur](Discussion avec le précepteur)
