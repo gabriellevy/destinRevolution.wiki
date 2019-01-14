@@ -24,7 +24,16 @@ Chrétien +2 -> D
 
 -----
 D. Il est inconvenant pour votre famille que vous lisiez ce genre de torchon. 
-Si vraiment vous êtes ouvert aux idées nouvelles je pourrai à la rigueur vous faire lire Rousseau. Il a le mérite d'être un bon chrétien et de professer des idées généreuses, surtout envers le peuple. Il pêche par contre au niveau du respect envers l'aristocratie mais nous sommes malheureusement à ce sujet dans une période de grande décadence.
- - Avec joie
- - Je préférerais apprendre sur le vrai gouvernement, celui par le roi et l'aristocratie
 
+Si vraiment vous êtes curieux des idées nouvelles je pourrai à la rigueur vous faire lire Rousseau. Il a le mérite d'être un bon chrétien et de professer des idées généreuses, surtout envers le peuple. Il pêche par contre au niveau du respect envers l'aristocratie mais nous sommes malheureusement à ce sujet dans une période de grande décadence.
+ - Avec joie -> E
+ - Je préférerais apprendre sur le vrai gouvernement, celui par le roi et l'aristocratie -> F
+
+E. 
++1 Populaire -> H
+
+F. 
+-1 Aristocratie +1 royauté -> H
+
+-----
+H. 
