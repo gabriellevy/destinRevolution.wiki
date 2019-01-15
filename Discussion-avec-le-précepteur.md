@@ -1,8 +1,11 @@
-À la fois un dialogue et la formation des caractéristiques principales du héros
+À la fois un dialogue et la formation des caractéristiques principales du héros.
+Attention cette partie est très importante et selon la personnalité qu'on se forge on ouvrira des portes et on en fermera d'autres.
 
 --------------
 Bonjour jeune homme.
-Je m'appelle Monsieur Joseph Lantelme. Je vais être votre nouveau précepteur.
+Je m'appelle Monsieur Joseph Lantelme. Je vais être votre nouveau précepteur. Comment t'appelle tu ?
+
+[on entre son nom]
 
 Qu'est-il arrivé à Monsieur Vaux ?
 
