@@ -9,8 +9,10 @@ Caractéristiques les plus importante car elles ouvrent et ferment des possibili
  - rebelle : opposition à l'ordre ancien, intérêt pour le changement et tendance à l'esprit de contradiction
 
 ## Politique
+Représente l'implication morale et physique dans les différents courants politiques. Si on se dirige fermement vers une vois on aura des options à ce sujet mais on en fermera d'autres.
  - aristocratique
  - royaliste
+ - populaire
 
 Religion : catholique de base. Peut- devenir franc-maçon ou athée ou que sais-je d'autre.
 
