@@ -10,5 +10,5 @@ Il recherche à la base une information importante pour cet art mais se retrouve
  - Madame d'Arteuil, aristocrate infiltrée dans tous els milieux qui a su éviter les soupçons et la guillotine grâce à son infinité de contacts et à des talents d'empoisonneuse qu'elle dissimule très bien. Elle a la recette de nombreuses formules y compris certaines qu'elles n'a jamais pu expérimenter faute de trouver les ingrédients. Ce sera une énorme source d'informations pour le héros qui ira jusqu'à fouiller le jardin des plantes pour recréer les recettes.
  - Un artiste (sculpteur ?) un peu poète
  - Un aventurier opportuniste ancien soldat et un peu brigand. Spécialiste des tripots et du jeu mais capable de tenir un certain rang dans ne conversation mondaine.
- - [La_religieuse_Marie](La religieuse Marie)
+ - [La religieuse Marie](La_religieuse_Marie)
  - un industriel moderne aux tendances mystiques (franc-maçon ?)
