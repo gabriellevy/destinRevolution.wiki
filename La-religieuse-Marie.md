@@ -1,0 +1,5 @@
+Personnage de [Pathologic Revolution](pathologic-revolution)
+
+Marie est une religieuse profondément croyante. La seule magie acceptable à ses yeux est donc le miracle pratiqué par la foi en Dieu, qu'elle est parfois capable elle-même de pratiquer devant un public fervent. Elle est donc en position difficile dans le changement de régime. Elle ne peut pas soutenir les chouans adeptes de toutes les sorcelleries mais en même temps ils sont aussi défenseurs de la foi chrétienne. Les révolutionnaires eux, sont souvent athées et opposés au clergé. Ils sont de toute façon hostiles à la magie même quand elle est d'origine miraculeuse chrétienne.
+
+En proie au doute elle essaye de trouver dans la prière le chemin à suivre. Et en attendant que la réponse vienne elle fait tout son possible pour atténuer les souffrances des chouans assiégés. Y compris en pratiquant le soin par imposition des mains si nécessaire. Et, en cas de besoin critique elle est même capable de reproduire la multiplication des pains pour nourrir les necessiteux.
