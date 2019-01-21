@@ -10,12 +10,19 @@ Il recherche à la base une information importante pour cet art mais se retrouve
 ## Déroulement
 Concerne la chronologie de la ville elle-même en général.
 **1er jour **le héros arrive en ville pour des raisons personnelles (mais déjà légèrement ésotérique, peut-être est-il alchimiste ?) => quelque chose d'imprévu se passe et le pousse à un début de curiosité et de recherches diverses.
+
 **2ème jour : **des chouans et des adeptes de magie se révèlent partout dans le quartier et entrent en ville. C'est le chaos. La police se retranche et attend l'armée.
+
 **3ème jour :** l'armée cerne les quartiers, il y a quelques affrontement légers
+
 **4ème jour :** l'armée installe des canons et des cavaliers sont présents. Les insurgés refusent de se rendre.
+
 **5ème jour : **le contrôle des quartiers passe d'un camps à l'autre. Les soldats dominent progressivement.
+
 **6ème jour :** le roi est exécuté. L'onde de choc brise la puissance de la magie et les insurgés sont battus. Ils sont faits prisonniers ou se cachent dans les bas-fonds.
+
 **7ème jour :** furieux, les survivants magiciens de nature créent une infâme maladie et la lancent sur Paris. (cela est encore inconnu, on constate juste que des gens semblent malades)
+
 **8ème jour :** De plus en plus de malades, les religieux aident autant que possible mais la mort du roi et leur désespoir affaiblissent leur foi et donc leur pouvoir.
 
 
