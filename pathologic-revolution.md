@@ -12,3 +12,11 @@ Il recherche à la base une information importante pour cet art mais se retrouve
  - Un aventurier opportuniste ancien soldat et un peu brigand. Spécialiste des tripots et du jeu mais capable de tenir un certain rang dans ne conversation mondaine.
  - [La religieuse Marie](La_religieuse_Marie)
  - un industriel moderne aux tendances mystiques (franc-maçon ?)
+
+
+## Idées désordonnées
+Jouer sur le fait qu'on découvre progressivement différentes strates de Paris selon le stade de l'histoire.
+1. les rues, les lieux iconiques (notre dame ?) et les endroits publiques (son hotel...)
+2. les salons plus huppés et les loges discrètes légèrement mystiques
+3. les bas-fonds. Des tripots au catacombes.
+4. les loges mystiques extrêmes. Franc-maçons en pleine prise de pouvoir, satanistes, alchimistes. Dans des salons ou des laboratoires discrets souvent reliés aux bas-fonds où leurs hommes de main leur livrent des informations et des victimes.
