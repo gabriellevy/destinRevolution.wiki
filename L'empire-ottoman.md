@@ -1,0 +1,7 @@
+Tandis que l'Europe se déchire dans des guerres, plus ou moins civiles, plus ou moins religieuses, ses vieux ennemis turcs sont perplexes.
+Les nouveaux concepts de rationalité, laïcité, libéralisme, ne les attirent pas le moins du monde. Du sultan au plus humble des pauvres musulmans ces idées sont absurdes. Et c'est sans parler de l'épouvantable athéisme. Si il fallait pencher d'un côté les turcs auraient donc plus de sympathie pour les catholiques, mais ce serait pencher très légèrement tant les catholiques sont l'ennemi suprême héréditaire.
+D'un autre côté la science a déjà montré son efficacité dans le seul domaine qui intéresse vraiment ce peuple éternellement dominateur : le militaire. La politique en vigueur est donc de ne pas trop se mêler des désordres européens mais de courtiser autant que possible leurs stratèges et ingénieurs militaires. Ces connaissances sont ensuite utilisées sans ménagement sur les peuples soumis à l'empire et régulièrement révolés. Par cette politique et par la bravoure extrême de son peuple, l'empire ottoman est et entend rester la plus grande puissance de la région.
+
+Si l'empire reste à l'écart des guerres révolutionnaire les turcs ne laissent pas pour autant en paix les côtes de l'Europe : ses redoutables corsaires esclavagistes continuent de faire régner la terreur dans toute la méditerranée. L'état actuel de délabrement de la marine française n'est d'ailleurs pas pour leur déplaire.
+
+![](https://histoireislamique.files.wordpress.com/2014/04/memet.jpg)
