@@ -1,4 +1,4 @@
-Les hidalgos sont les nobles espagnols. Ce titre ne signifie absolument pas qu'ils sont riches et puissants, seulement qu'ils sont descendants de sang noble et en tant que tels ont des droits et des devoirs très forts.
+Les hidalgos sont les nobles [espagnols](Les-Espagnols). Ce titre ne signifie absolument pas qu'ils sont riches et puissants, seulement qu'ils sont descendants de sang noble et en tant que tels ont des droits et des devoirs très forts.
 En particulier ils ont interdiction de travailler de leurs mains ce qui les destituerait immédiatement de leurs titres de noblesse. Ils ont aussi l'obligation de faire leur service militaire.
 Tout ceci fait d'eux plus souvent des pauvres chevaliers errants que des puissants aristocrates. Malgré cela ils sont très fiers de leur statut et profondément dévoués à leur roi. Le respect dans lequel ils sont tenus par tout le peuple qui considère leur sang comme porteur de toute la force de leurs ancêtres leur inspire une force et un courage hors du commun. 
 
