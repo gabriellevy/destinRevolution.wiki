@@ -9,3 +9,8 @@
 
 ## Idées de scénarios
 * [Création d'une société secrète](Création_société_secrète)
+
+## Idéologie
+* [L'argent](La-normalisation-de-la-cupidité)
+* [Calendrier révolutionnaire](Calendrier-révolutionnaire)
+* [Celtes nationalistes](Nationalisme-et-celtes)
