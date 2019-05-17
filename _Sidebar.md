@@ -6,3 +6,6 @@
 * [Allemands](Allemands)
 * [La russie](Russie)
 * [Les Habsbourg](habsbourg)
+
+## Idées de scénarios
+* Création d'une société secrète
