@@ -1,0 +1,5 @@
+La révolution n'est pas apparue du jour au lendemain sans signe avant coureur. Celà fait des décennies que les idéologies des lumières se répandant dans l'europe entière et que chacun y réagit à sa manière. Les puissances royalistes européennes sont donc bien conscientes que la menace ne vient pas seulement de la puissance de la France elle-même mais aussi des idéologues et des conspirateurs en leur propre sein.
+
+Les plus dangereux sont les bourgeois. Éduqués, riches, de plus en plus nombreux, utiles au pays et ils le savent. Ils publient des pamphlets, créent des loges maçonniques et autres [sociétés secrètes](Les-sociétés-secrètes) et entrent en relation avec leurs équivalnts des pays étrangers.
+
+Comme souvent, la revendication principale est la baisse des impôts. Mais elle s'aggrave d'une contestation virulente du fait que l'aristocratie et le clergé n'en payent pas. Les monarques qui désirent au contraire augmenter les impôts pour combattre la France sont donc menés à la répression constamment et surtout à la peur qu'en cas de défaite leur propre peuple se rallie à l'ennemi.
