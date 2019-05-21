@@ -17,7 +17,7 @@
 * [Celtes nationalistes](Nationalisme-et-celtes)
 
 ## Noblesse
-[Hidalgos](Hidalgos)
-[Aristocratie](L'état-de-l'Aristocratie)
-[Les libertins](Les-libertins)
-[Honneur](honneur)
+* [Hidalgos](Hidalgos)
+* [Aristocratie](L'état-de-l'Aristocratie)
+* [Les libertins](Les-libertins)
+* [Honneur](honneur)
