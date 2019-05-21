@@ -9,7 +9,7 @@
 
 ## Idées de scénarios
 * [Création d'une société secrète](Création_société_secrète)
-* [Notes pour jdr](jdr)
+* [Notes pour jdr](Base-d'idées-de-jeu-de-rôle-dans-cet-Univers)
 
 ## Idéologie
 * [L'argent](La-normalisation-de-la-cupidité)
