@@ -1,0 +1,9 @@
+Petit livre dont on est le héros juste destiné à permettre le test de la rfactorisation du code de destinLib (en particulier la dissociation Construction/Exécution)
+
+Le héros est un guerrier noble français. 
+
+### Sélection des caracs de base du perso
+maximum 3 choix, pas forcément présents au début mais complété à posteriori en fonction des idées dans l'aventure.
+
+### Auberge
+Il arrive dans une auberge où il ignore si il sera bien accueilli ou non car en ce moment il y a un mouvement révolutionnaire très virulent en vers les nobles.
