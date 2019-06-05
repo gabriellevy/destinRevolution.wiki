@@ -23,3 +23,6 @@
 * [Aristocratie](L'état-de-l'Aristocratie)
 * [Les libertins](Les-libertins)
 * [Honneur](honneur)
+
+## Jeu de rôle
+* [Caractéristiques](caracs-jdr)
