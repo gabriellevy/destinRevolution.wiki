@@ -26,4 +26,4 @@
 * [Honneur](honneur)
 
 ## Jeu de rôle
-* [Caractéristiques](caracs-jdr)
+* [Caractéristiques](Caractéristiques)
