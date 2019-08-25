@@ -4,8 +4,8 @@
 * [Les espagnols](Les-Espagnols)
 * [États-unis](États-unis-d'amérique)
 * [Allemands](Allemands)
-* [La russie](Russie)
-* [Les Habsbourg](habsbourg)
+* [La russie](La-Russie)
+* [Les Habsbourg](Les-Habsbourgs)
 
 ## Idées de scénarios
 * [Création d'une société secrète](Création_société_secrète)
