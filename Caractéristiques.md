@@ -78,3 +78,9 @@ Bonus à la richesse.
 ## Magicien
 * Inspiration (imagination, capacité à lancer des sorts)
 * Aura (attire les créatures magiques, les mets en confiance, les nourrit)
+
+# Politique
+Le personnage a une grossière "orientation politique" déduite de ses orientations et aura des bonus si il la suit : 
+* royaliste : ajouter prêtre, guerrier, aristocrate
+* révolutionnaire : bourgeois + érudit + travailleur
+* magie : magicien + malandrin + aventurier
