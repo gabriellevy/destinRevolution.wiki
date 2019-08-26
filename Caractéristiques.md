@@ -52,9 +52,6 @@ Le niveau dans cette classe détermine grandement la richesse du personnage.
 * Artisanat
 * Compagnonnage
 
-## Aristocrate
-Bonus à la richesse.
-
 ## Aventurier (libertin?)
 - navigation
 - débrouillardise
