@@ -22,37 +22,37 @@ Parfois des tests peuvent se faire avec une caractéristique ou une autre. On pe
 Les compétences sont réparties entre des groupes qui constituent des orientations générales pour les personnages.
 ##Aristocrate
 
-## Prêtre
+## Religion
 Un personnage joueur ayant des points en prêtre est considéré comme catholique et plutôt soutien de la monarchie.
  * prière (gain de points de carac par la prière)
  * miracle (invocation d'effets miraculeux bénéfiques)
  * pureté (combat contre les effets magiques et diableries)
 
-## Guerrier
+## Guerre
 Peut être un militaire, un mercenaire ou même un pirate.
 * Commander
 * Corps à corps
 * Tir
 
-## Aristocrate
+## Noblesse
 Plus de richesse. Au moins un signifie que le joueur est un noble.
 * Duel
 * Équitation
 * Étiquette (= élégance)
 
-## Bourgeois
+## Bourgeoisie
 Le bourgeois est un citadin bien intégré dans la vie économique de sa ville. Souvent instruit, souvent riche. Sa réputation dans sa communauté est exemplaire et lui assure, avec sa fortune, un large réseau de contacts.
 Le niveau dans cette classe détermine grandement la richesse du personnage.
 * Commerce
 * Entrepreneur (organisateur)
 * Réseau
 
-## Travailleur
+## Travail
 * Nature (agriculture, herbes, animaux)
 * Artisanat
 * Compagnonnage
 
-## Aventurier (libertin?)
+## Liberté (aventurier?)
 - navigation
 - débrouillardise
 - 
@@ -66,18 +66,18 @@ Le niveau dans cette classe détermine grandement la richesse du personnage.
 * Discrétion
 * assassinat
 
-## Artiste
+## Art
 * Comédie/Poésie
 * Musique
 * Discours
 * Peinture / sculpture
 
-## Magicien
+## Féérie
 * Inspiration (imagination, capacité à lancer des sorts)
 * Aura (attire les créatures magiques, les mets en confiance, les nourrit)
 
 # Politique
 Le personnage a une grossière "orientation politique" déduite de ses orientations et aura des bonus si il la suit : 
-* royaliste : ajouter prêtre, guerrier, aristocrate
+* royaliste : ajouter religion, guerrier, noblesse : se perd quand le personnage n'agit pas selon les lois de l'honneur et ne soutient pas la royauté
 * révolutionnaire : bourgeois + érudit + travailleur
 * magie : magicien + malandrin + aventurier
