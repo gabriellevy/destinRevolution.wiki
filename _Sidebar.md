@@ -19,6 +19,9 @@
 * [Celtes nationalistes](Nationalisme-et-celtes)
 * [Les voies et valeurs](Les-voies-et-valeurs)
 
+## Factions internes
+* [Les chouans](Les-chouans)
+
 ## Noblesse
 * [Hidalgos](Hidalgos)
 * [Aristocratie](L'état-de-l'Aristocratie)
