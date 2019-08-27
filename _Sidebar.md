@@ -9,7 +9,6 @@
 
 ## Idées de scénarios
 * [Création d'une société secrète](Création_société_secrète)
-* [Notes pour jdr](Base-d'idées-de-jeu-de-rôle-dans-cet-Univers)
 * [Mini-aventure de test](Mini-aventure-de-test)
 * [Prologue des ardennes](Prologue-des-ardennes)
 
