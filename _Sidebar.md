@@ -16,7 +16,6 @@
 * [L'argent](La-normalisation-de-la-cupidité)
 * [Calendrier révolutionnaire](Calendrier-révolutionnaire)
 * [Celtes nationalistes](Nationalisme-et-celtes)
-* [Les voies et valeurs](Les-voies-et-valeurs)
 
 ## Factions internes
 * [Les chouans](Les-chouans)
