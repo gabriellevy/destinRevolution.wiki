@@ -26,7 +26,7 @@
 * [Hidalgos](Hidalgos)
 * [Aristocratie](L'état-de-l'Aristocratie)
 * [Les libertins](Les-libertins)
-* [Honneur](honneur)
+* [Honneur](L'Honneur)
 
 ## Jeu de rôle
 * [Caractéristiques](Caractéristiques)
