@@ -20,11 +20,11 @@ Type d'appartenance : Chouans (Religion, Force, Travail, Féérie)
 Type d'appartenance : Armée républicaine (Force, Lumières, Noblesse, Érudit)
 
 ### Cyrano de Bergerac
-
-* Habileté : 5
+De la pièce d'Edmond Rostand
+* Habileté : 6
 * Puissance physique : 4
 * Intelligence : 5
 * Volonté : 5
-* Charisme : 3
+* Charisme : 2
 
 Type d'appartenance : Soldat libertin (Liberté, Force, Art, Noblesse)
