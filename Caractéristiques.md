@@ -74,9 +74,3 @@ Le niveau dans cette classe détermine grandement la richesse du personnage.
 Voie de la magie pure. Les personnages dans cete voie sont soit magiciens soit des créatures magiques eux-mêmes. Cette voie est la plus riche mais aussi la plus dangereuse car ces créatures sont souvent traquées. La vertu essentielle de cette voie est l'imagination.
 * Inspiration (imagination, capacité à lancer des sorts)
 * Aura (attire les créatures magiques, les mets en confiance, les nourrit)
-
-# Politique
-Le personnage a une grossière "orientation politique" déduite de ses orientations et aura des bonus si il la suit : 
-* royaliste : ajouter religion, guerrier, noblesse : se perd quand le personnage n'agit pas selon les lois de l'honneur et ne soutient pas la royauté
-* révolutionnaire : bourgeois + érudit + travailleur
-* magie : magicien + malandrin + aventurier
