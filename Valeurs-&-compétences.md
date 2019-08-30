@@ -20,11 +20,12 @@ Un personnage respectant la force avant tout. Que ce soit au pistolet à l'épé
 * athlétisme
 
 ## Noblesse
-Plus de richesse. Au moins un point ici signifie que le joueur est un noble.
-Ce personnage est humain mais fortement convaincu de la profonde supériorité de la royauté et de sa noblesse. Ses prouesses au combat et ailleurs résultent fortement de sa foi en lui-même et en ses ancêtres. Il peut éventuellement être magicien même si ce sera modestement. La valeur primordiale de cette voie est l'[honneur](L'Honneur).
+Ce personnage est un noble profondément convaincu de la supériorité de la royauté et de sa noblesse. Il respecte à la lettre les règles ancestrales de chevalerie et est tout dévoué à sa famille. Ses prouesses au combat et ailleurs résultent fortement de sa foi en lui-même et en ses ancêtres. 
+La valeur primordiale de cette voie est l'[honneur](L'Honneur).
 * Duel
 * Équitation
 * Étiquette (= élégance)
+Plus de richesse. Au moins un point ici signifie que le joueur est un noble.
 
 ## Lumières
 Adepte des philosophes des lumières, ce personnage est un révolutionnaire convaincu. Pas forcément extrémiste pour autant il lui apparaît néanmoins que la société doit se transformer massivement. En général c'est un bourgeois c'est à dire un citadin bien intégré dans la vie économique de sa ville. Souvent instruit, souvent aisé. Sa réputation dans sa communauté est exemplaire et lui assure, avec sa fortune, un large réseau de contacts.
