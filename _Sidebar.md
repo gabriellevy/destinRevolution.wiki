@@ -28,3 +28,4 @@
 
 ## Jeu de rôle
 * [Caractéristiques](Caractéristiques)
+* [Valeurs & compétences](Valeurs-&-compétences)
