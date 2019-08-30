@@ -7,7 +7,8 @@ Les personnages pieux ont tellement foi en Dieu que les miracles qu'ils créent 
  * pureté (combat contre les effets magiques et diableries)
 
 ## Ordre
-Un personnage suivant cette valeur a soif d'une société et d'une vie bien structurée. Quelles que soient ses autres valeurs il n'aura de cesse de les optimiser et organiser au mieux.
+Un personnage suivant cette valeur a soif d'une société et d'une vie bien structurée. Quand il est dans un groupe de ce type sa loyauté est inébranlable et sa haine des traîtres sans limite.
+Quelles que soient ses autres valeurs il n'aura de cesse de les optimiser et organiser au mieux.
 * Commander
 * Connaissance des lois
 * Planifier (logistique, ...)
