@@ -9,11 +9,16 @@ capacité au combat, à effectuer des manœuvres subtiles en particulier avec le
 ### Puissance physique
 Tout ce qui tourne autour de la puissance musculaire au sens large, où les muscles sont primordiaux. Cela inclut bien sûr les travaux de force mais aussi l'escalade et l'athlétisme en général, endurance comprise.
 ### Intelligence
+Capacité à raisonner, à exercer les travaux  complexe comme la médecine ou les sciences.
 
 ### Volonté
 Résistance aux tentations, création ou suppression de miracles et de magie
 
 ### Charisme
+Beauté, capacité à charmer les gens que ce soit par le physique, une jolie voie ou une attitude magnétique.
+
+### Perception
+Acuité des sens. Capacité à ressentir les sentiments des gens juste en les écoutant et observant. Capacité à sentir la magie des environs et dans une certaine mesure à la comprendre.
 
 ### Cas particuliers
 Parfois des tests peuvent se faire avec une caractéristique ou une autre. On peut discuter par exemlple de si c'est l'habileté ou la puissance physique qui sont à utiliser pour des acrobaties. Ou de si la volonté est plus adaptée aux tests d'endurance que la puissance physique...
