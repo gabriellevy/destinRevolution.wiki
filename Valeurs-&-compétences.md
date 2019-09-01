@@ -44,9 +44,10 @@ Le niveau dans cette classe détermine grandement la richesse du personnage.
 - discrétion
 - détrousser
 
-## Érudit
+## Savoir
 * Histoire & Monde
 * Science
+* Médecine
 
 ## Art
 * Comédie
