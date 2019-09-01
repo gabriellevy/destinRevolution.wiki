@@ -17,7 +17,7 @@ Quelles que soient ses autres valeurs il n'aura de cesse de les optimiser et org
 Un personnage respectant la force avant tout. Que ce soit au pistolet à l'épée ou à mains nues, son corps est une arme vivante. Il peut autant être un militaire (ordre et force), un mercenaire ou même un pirate (liberté et force).
 * Corps à corps
 * Tir
-* athlétisme
+* athlétisme (sauf endurance)
 
 ## Noblesse
 Ce personnage est un noble profondément convaincu de la supériorité de la royauté et de sa noblesse. Il respecte à la lettre les règles ancestrales de chevalerie et est tout dévoué à sa famille. Ses prouesses au combat et ailleurs résultent fortement de sa foi en lui-même et en ses ancêtres. 
@@ -37,6 +37,7 @@ Le niveau dans cette classe détermine grandement la richesse du personnage.
 * Nature (agriculture, herbes, animaux)
 * Artisanat
 * Compagnonnage
+* endurance
 
 ## Liberté (aventurier?)
 - navigation
