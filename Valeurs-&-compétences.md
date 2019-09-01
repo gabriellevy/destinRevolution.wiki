@@ -28,7 +28,7 @@ La valeur primordiale de cette voie est l'[honneur](L'Honneur).
 Plus de richesse. Au moins un point ici signifie que le joueur est un noble.
 
 ## Lumières
-Adepte des philosophes des lumières, ce personnage est un révolutionnaire convaincu. Pas forcément extrémiste pour autant il lui apparaît néanmoins que la société doit se transformer massivement. En général c'est un bourgeois c'est à dire un citadin bien intégré dans la vie économique de sa ville. Souvent instruit, souvent aisé. Sa réputation dans sa communauté est exemplaire et lui assure, avec sa fortune, un large réseau de contacts.
+Adepte des philosophes des lumières, ce personnage est très largement libéral que ce soit au niveau culturel ou économique et est donc très probablement un révolutionnaire convaincu. Pas forcément extrémiste pour autant il lui apparaît néanmoins que la société doit se transformer massivement. En général c'est un bourgeois c'est à dire un citadin bien intégré dans la vie économique de sa ville. Souvent instruit, souvent aisé. Sa réputation dans sa communauté est exemplaire et lui assure, avec sa fortune, un large réseau de contacts.
 Le niveau dans cette classe détermine grandement la richesse du personnage.
 * Commerce
 * Réseau (facilités politiques car il intrigue depuis avant la révolution et est dans le camps actuellement le plus au pouvoir)
