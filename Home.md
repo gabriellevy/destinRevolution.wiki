@@ -1,6 +1,2 @@
 A faire : 
-
-
-Sur le prologue des ardennes : 
-* id à remplir (Marjolaine) : prieresEntendues
-* et la fin ? => au moins un genre de compte rendu...
+conclure l'histoire en ajoutant des légendes qui égaliseront les totaux des différentes caractéristiques. Par exemple via mon magazine Mythologie sur les celtes.
