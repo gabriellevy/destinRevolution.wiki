@@ -1,4 +1,4 @@
-"La cité des corsaires"
+"Le nid de corsaires"
 
 Saint Malo est depuis des siècles le plus redoutable port de corsaires de la France, d'où partirent entre autres Duguay-Trouin et Surcouf. Ce nid à corsaire est esponsable de la capture de milliers de bateaux de commerce et de guerre. Les hollandais et les anglais ont juré sa perte et l'ont fait savoir, au point que la ville a été transformée en véritable fortesse par Vauban sous Louis XIV. Grâce à cette précaution ses ennemis ne sont jamais arrivés à grand chose malgré leurs attaques. La plus célèbre étant celle où ils projettèrent sur la ville un bâteau transformé en machine infernale explosive géante.
 
