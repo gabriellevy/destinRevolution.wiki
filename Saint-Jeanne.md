@@ -1,5 +1,7 @@
 Depuis son martyr par les anglais en 1431 Jeanne d'Arc est devenue un puissant symbole pour la France, en particulier pour l'armée, la royauté, et toute la chrétienté du pays. Mais le temps des croisades et de la défense du roi et de la patrie est loin. Jeanne est un symbole qu'il est devenu difficile d'invoquer quand l'essentiel des guerres de la France est contre des chrétiens, et rarement défensives. De plus la dissolution et dégénérescence de la noblesse la rendait peu apte à invoquer la sainte pucelle. Comment y parvenir quand les ducs sont plus experts comme galants et courtisans que comme guerriers ?
+
 Cela fait donc plus d'un siècle qu'on n'a plus réussi à invoquer la pucelle d'Orléans contre un ennemi de la France. A cette époque elle avait aidé les rois à soumettre les révoltés huguenots. Une fois encore elle avait évité l'explosion de la France. Une fois encore elle avait déjoué les plans des perfides [anglais](Les-Anglais).
+
 Mais les temps ont changé. Les révolutionnaires, régicides et athées, sont les pires ennemis que la couronne française ait connu. Les armées étrangères tambourinent aux portes de la France. Les anglais mêmes sont de retour, harcelant ce qui reste de la flotte royale. La situation est donc plus propice que jamais. Il ne manque plus que des héros pieux et patriotes à la fois pour invoquer la sainte et expulser l'hérésie et l'étranger hors de France une fois de plus.
 
 ![](https://www.traditions-monastiques.com/3917-large_default/pierre-ste-jeanne-arc-iep06.jpg)
