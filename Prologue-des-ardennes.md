@@ -1,7 +1,8 @@
 A faire : 
 
 index : combatHommeSauvage (au niveau de sexe)
-
+sinon autre méthode : flatterie de l'homme sauvage et le lancer à al recherche d'une autre plus belle
+--------
 
 Cette aventure courte et facultative a pour but de déterminer de manière ludique le personnage d'un joueur. Elle l'encourage à faire des choix pratiques et moraux qui progressivement façonnent le style, le peuple, la moralité et l'équipement du personnage.
 
