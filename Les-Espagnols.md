@@ -2,7 +2,4 @@ Les espagnols sont un peuple fier, tourmenté et agressif qui, à l'heure de la 
 
 ![](https://qph.fs.quoracdn.net/main-qimg-2e60fdf8237a99e0ae7ba4e64249fe92)
 
-Malgré leur richesse écrsante et leur courage leur empire semble en plein déclin. Leur économie au lieu de profiter de l'énorme afflux d'or et d'argent qu'elle reçoit des amériques s'affaiblit et est utilisée pour acheter les produits étrangers plus modernes, aggravant leur retard.
-
-Nul n'est plus ardent catholique que les espagnols. La réforme protestante n'a jamais pu prendre pied en Espagne. La sainte inquisition pourchasse et brûle les hérétiques, et leurs siècles de guerre contre leurs oppresseurs musulmans ont fait d'eux des défenseurs autoproclamés de la foi.
-
+Malgré leur richesse écrasante et leur courage leur empire est en plein déclin. Leur économie au lieu de profiter de l'énorme afflux d'or et d'argent qu'elle a reçu des amériques s'affaiblit et est utilisée pour acheter les produits étrangers plus modernes, aggravant leur retard. Les flottes françaises et surtout [anglaises](Les-Anglais) ont largement surclassé la leur. Il leur reste toujours l'optimisme et la foi. Nul n'est plus ardent catholique que les espagnols. La réforme protestante n'a jamais pu prendre pied en Espagne. La sainte inquisition pourchasse et brûle les hérétiques, et leurs siècles de guerre contre leurs oppresseurs musulmans ont fait d'eux des défenseurs autoproclamés de la foi.
