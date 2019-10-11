@@ -4,4 +4,5 @@ Tout ceci fait d'eux plus souvent des pauvres chevaliers errants que des puissan
 
 En fait il est juste que leurs ascendants, pour peu qu'ils aient aussi été nobles et soldats, leur transmettent une part de leur force passée par l'intermédiaire de leur foi et de la magie latente qu'elle génère. Cela fait des hidalgos une forme de moine guerrier dont la force réside autant dans ses propres capacités que dans la confiance qu'inspire sa lignée. Un bon hidalgo ne manque donc jamais une occasion de se vanter de ses ancêtres et de leurs exploits et les meilleurs sont souvent aussi ceux qui sont les plus doués pour raconter ou même chanter les aventures de leurs pères.
 
-![](https://pre00.deviantart.net/f117/th/pre/i/2014/192/1/f/portrait_by_takeda11-d7q8sjx.jpg)
+![](
+![](https://pre00.deviantart.net/7663/th/pre/f/2013/025/a/6/conquistadores_by_7leipnir-d5snazn.jpg))
