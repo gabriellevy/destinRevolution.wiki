@@ -36,3 +36,6 @@
 * [Caractéristiques](Caractéristiques)
 * [Valeurs & compétences](Valeurs-&-compétences)
 * [Archétypes de persos](Archétypes-de-personnages)
+
+## Autres jeux
+* [La compagnie de mercenaires](La-compagnie-de-mercenaires)
