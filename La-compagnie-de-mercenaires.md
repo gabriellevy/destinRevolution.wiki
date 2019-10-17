@@ -35,7 +35,9 @@ courants qui ont besoin de factions : magiciens, patriotes, russes, protestants,
 * anglais : monarchistes, anglais
 * prêtres réfractaires : catholiques
 * franc-maçons : révolutionnaires, anti catholiques
-* jacobins: révolutionnaires
+* jacobins: révolutionnaires, patriotes
+* satanistes : révolutionnaires, anti catholiques
+* druides : magiciens
 
 ## Compétences de mercenaires en mode gestion de compagnie : 
 * négociateur : possibilité de négocier la mission : 90% de chance de gagner 10% de plus. 10% de chance de perdre el contrat.
