@@ -22,6 +22,7 @@ Trouver un nom cool de compagnie de mercenaires comme titre.
 Système d'exp basique qui monte quand on participe à une mission entre autres
 * éventuellement appartiennent à une faction : plus de missions de cette faction et il refuse de participer à des missions contre cette faction
 * doivent avoir une mission de temps à autre (sur laquelle ils sont payés) sinon ils partent (mais pourraient revenir plus tard par nouveau recrutement éventuellement)
+* niveau de magie et d'antimagie. Selon ce niveau il a plus de capacités magiques mais en plus la magie alentour est plus ou moins efficace
 
 ## Caserne
 ??
