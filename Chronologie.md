@@ -1,24 +1,24 @@
-1787-1789 : la marche à la Révolution
+## 1787-1789 : la marche à la Révolution
 
-    22 février-25 mai 1787 : L’Assemblée des notables est réunie pour discuter des réformes proposées par Calonne, et s’y oppose.
-    8 avril 1787 : Calonne tombe en disgrâce. Il est remplacé le mois suivant par Loménie de Brienne.
-    Été 1787 : Brienne entre dans une lutte avec les Parlements pour faire approuver ses réformes.
-    7 novembre 1787 : Édit de Versailles par lequel les Protestants et certains Juifs ont accès à l’état-civil.
-    19 février 1788 : Création de la Société des Amis des Noirs, par Brissot : elle sera un important mouvement de soutien à l’abolition progressive de l’esclavage et à l’égalité pour les libres de couleur.
-    8 mai 1788 : Un lit de justice tenu à Versailles impose de nouvelles réformes contre la volonté des Parlements. Le bras de fer avec ceux-ci se poursuit.
-    7 juin 1788 : « Journée des tuiles » à Grenoble en soutien au Parlement du Dauphiné.
-    21 juillet 1788 : Réunion des États-généraux du Dauphiné au château de Vizille.
-    8 août 1788 : La réunion des États-généraux est annoncée pour le 1er mai suivant.
-    26 août 1788 : Necker remplacer Loménie de Brienne aux finances.
-    27 décembre 1788 : Louis XVI accepte et valide le doublement de la députation du Tiers état, contre l’avis de l’assemblée des notables réunie à ce sujet.
-    Janvier 1789 : Sieyès publie Qu’est-ce que le tiers état ?
-    27 janvier 1789 : « Journée des bricoles » à Rennes : affrontements mortels entre jeunes nobles et bourgeois.
-    26-28 avril 1789 : « Affaire Réveillon » : émeutes dans Paris.
-    30 avril 1789 : Plusieurs députés aux États-généraux forment le « club Breton », ancêtre du club des Jacobins.
+ * 22 février-25 mai 1787 : L’Assemblée des notables est réunie pour discuter des réformes proposées par Calonne, et s’y oppose.
+ * 8 avril 1787 : Calonne tombe en disgrâce. Il est remplacé le mois suivant par Loménie de Brienne.
+ * Été 1787 : Brienne entre dans une lutte avec les Parlements pour faire approuver ses réformes.
+ * 7 novembre 1787 : Édit de Versailles par lequel les Protestants et certains Juifs ont accès à l’état-civil.
+ * 19 février 1788 : Création de la Société des Amis des Noirs, par Brissot : elle sera un important mouvement de soutien à l’abolition progressive de l’esclavage et à l’égalité pour les libres de couleur.
+ * 8 mai 1788 : Un lit de justice tenu à Versailles impose de nouvelles réformes contre la volonté des Parlements. Le bras de fer avec ceux-ci se poursuit.
+ * 7 juin 1788 : « Journée des tuiles » à Grenoble en soutien au Parlement du Dauphiné.
+ * 21 juillet 1788 : Réunion des États-généraux du Dauphiné au château de Vizille.
+ * 8 août 1788 : La réunion des États-généraux est annoncée pour le 1er mai suivant.
+ * 26 août 1788 : Necker remplacer Loménie de Brienne aux finances.
+ * 27 décembre 1788 : Louis XVI accepte et valide le doublement de la députation du Tiers état, contre l’avis de l’assemblée des notables réunie à ce sujet.
+ * Janvier 1789 : Sieyès publie Qu’est-ce que le tiers état ?
+ * 27 janvier 1789 : « Journée des bricoles » à Rennes : affrontements mortels entre jeunes nobles et bourgeois.
+ * 26-28 avril 1789 : « Affaire Réveillon » : émeutes dans Paris.
+ * 30 avril 1789 : Plusieurs députés aux États-généraux forment le « club Breton », ancêtre du club des Jacobins.
 
  
 
-Été 1789 : le basculement
+## Été 1789 : le basculement
 
     5 mai 1789 : Ouverture des États-généraux, discours introductifs de Louis XVI et Necker.
     17 juin 1789 : Le Tiers-état se proclame Assemblée nationale, le clergé et la noblesse n’ayant pas répondu favorablement à son invitation à le rejoindre.
