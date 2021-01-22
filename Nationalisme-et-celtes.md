@@ -1,6 +1,6 @@
 Paradoxalement, alors que le France s'efforce de mettre en place une identité nationale à grand coup de propagande et en imposant le français partout, c'est à ce moment que les identités enfouies remontent à la surface.
-Ainsi la racine celtique de la France semble à certains plus nationale que l'envahissante domination des Francs qui sont après tout des envahisseurs germaniques et des oppresseurs. Et puis les aristocrates détestés ne sont-ils pas les descendants des soldats francs qui soumirent les gaulois.
+Ainsi la racine celtique de la France semble à certains plus nationale que l'envahissante domination des Francs qui sont après tout des envahisseurs germaniques et des oppresseurs. Et puis les aristocrates détestés ne sont-ils pas les descendants des soldats francs qui soumirent les gaulois ?
 
-À ces réflexions floues s'ajoute avant tout les traditions anciennes restées vivaces. S'y mélangent l'image du prêtre chrétien avec celle du druide. Un assemblage inacceptable pour le pape mais pourtant bien vivant et accepté en bretagne en particulier.
+À ces réflexions floues s'ajoute avant tout les traditions anciennes restées vivaces. S'y mélangent l'image du prêtre chrétien avec celle du druide. Un assemblage inacceptable pour le pape mais pourtant bien vivant et accepté en Bretagne en particulier.
 
-Le governement français a bien du mal à juger ces tentatives comme positives ou non. Ces nouveaux celtes sont pour l'instant patriotes et jugent que c'est la révolution qui les a ramené à leur vraie nature. Mais en même temps ils s'éloignent du rêve de nation française unie. Quand voudront-t'il leur propre pays ?
+Le gouvernement français a bien du mal à juger ces tentatives comme positives ou non. Ces nouveaux celtes sont pour l'instant patriotes et jugent que c'est la révolution qui les a ramené à leur vraie nature. Mais en même temps ils s'éloignent du rêve de nation française unie. Quand voudront-t'il leur propre pays ?
